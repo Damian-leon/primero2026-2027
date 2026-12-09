@@ -1,41 +1,41 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="-BjQqSCZW5VUwU84jY36">
-    <mxGraphModel dx="2586" dy="1424" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#1E1E1E" math="0" shadow="0" adaptiveColors="none">
+    <mxGraphModel dx="2174" dy="1197" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" background="#1E1E1E" math="0" shadow="0" adaptiveColors="none">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="inicio" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="inicio" vertex="1">
-          <mxGeometry height="44" width="140" x="260" y="193" as="geometry" />
+          <mxGeometry height="44" width="140" x="260" y="230" as="geometry" />
         </mxCell>
         <mxCell id="decl" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="cantClientes, cli, tipoProducto, cantidad = entero&lt;br&gt;precio, valorPagar, totalRecaudado = real&lt;br&gt;nombre = cadena&lt;br&gt;totalRecaudado = 0" vertex="1">
-          <mxGeometry height="70" width="420" x="120" y="252" as="geometry" />
+          <mxGeometry height="70" width="420" x="120" y="290" as="geometry" />
         </mxCell>
         <mxCell id="lc1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Presentar(&quot;Ingrese la cantidad de clientes:&quot;)&lt;br&gt;Leer cantClientes" vertex="1">
-          <mxGeometry height="40" width="460" x="100" y="340" as="geometry" />
+          <mxGeometry height="40" width="460" x="100" y="380" as="geometry" />
         </mxCell>
         <mxCell id="d1" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="cantClientes &lt;= 0" vertex="1">
-          <mxGeometry height="70" width="220" x="220" y="410" as="geometry" />
+          <mxGeometry height="70" width="220" x="220" y="445" as="geometry" />
         </mxCell>
         <mxCell id="r1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Presentar(&quot;Debe ser mayor que 0. Intente de nuevo:&quot;)&lt;br&gt;Leer cantClientes" vertex="1">
-          <mxGeometry height="60" width="374" x="500" y="415" as="geometry" />
+          <mxGeometry height="60" width="374" x="500" y="450" as="geometry" />
         </mxCell>
         <mxCell id="ZmJZfbGsq88CJY4Ma7Yr-5" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#FFFFFF;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=13;fontColor=#FFFFFF;labelBackgroundColor=#1E1E1E;endArrow=classic;libavoidRouting=1;labelPlacement=auto;" target="d2" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c1" parent="1" style="html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="cli = 1" vertex="1">
-          <mxGeometry height="40" width="200" x="230" y="500" as="geometry" />
+          <mxGeometry height="30" width="200" x="230" y="540" as="geometry" />
         </mxCell>
         <mxCell id="d2" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="cli &lt;= cantClientes" vertex="1">
-          <mxGeometry height="60" width="280" x="190" y="558" as="geometry" />
+          <mxGeometry height="60" width="280" x="190" y="590" as="geometry" />
         </mxCell>
         <mxCell id="pt" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Presentar(&quot;Total recaudado: $&quot; + totalRecaudado)" vertex="1">
-          <mxGeometry height="60" width="350" x="560" y="558" as="geometry" />
+          <mxGeometry height="60" width="350" x="550" y="590" as="geometry" />
         </mxCell>
         <mxCell id="fin" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="fin" vertex="1">
           <mxGeometry height="44" width="140" x="260" y="1529" as="geometry" />
         </mxCell>
         <mxCell id="np" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=20;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Presentar(&quot;Cliente &quot; + cli + &quot;: ingrese el nombre&quot;)&lt;br&gt;Leer nombre&lt;br&gt;Presentar(&quot;Ingrese el tipo de producto (1 = Café, 2 = Sándwich, 3 = Jugo natural)&quot;)&lt;br&gt;Leer tipoProducto" vertex="1">
-          <mxGeometry height="130" width="535" x="62.5" y="648" as="geometry" />
+          <mxGeometry height="85" width="535" x="62.5" y="690" as="geometry" />
         </mxCell>
         <mxCell id="d3" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=14;fillColor=#111111;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="tipoProducto &lt; 1 O tipoProducto &gt; 3" vertex="1">
           <mxGeometry height="85" width="340" x="160" y="808" as="geometry" />
@@ -83,12 +83,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e5" edge="1" parent="1" source="r1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=13;labelBackgroundColor=#1E1E1E;endArrow=classic;exitX=0.5;exitY=0;entryX=0.5;entryY=0;rounded=0;orthogonalLoop=1;jettySize=auto;" target="d1">
-          <mxGeometry relative="1" x="-0.2324" as="geometry">
-            <Array as="points">
-              <mxPoint x="687" y="390" />
-              <mxPoint x="330" y="390" />
-            </Array>
-          </mxGeometry>
+          <mxGeometry relative="1" x="-0.2324" as="geometry" />
         </mxCell>
         <mxCell id="e6" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=13;labelBackgroundColor=#1E1E1E;endArrow=classic;labelPlacement=auto;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="c1" value="NO">
           <mxGeometry relative="1" x="0.6" y="20" as="geometry">
@@ -99,9 +94,9 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e9" edge="1" parent="1" source="pt" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=13;labelBackgroundColor=#1E1E1E;endArrow=classic;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="fin">
-          <mxGeometry relative="1" x="0.2382" as="geometry">
+          <mxGeometry relative="1" x="0.2955" as="geometry">
             <Array as="points">
-              <mxPoint x="1008" y="570" />
+              <mxPoint x="1008" y="620" />
               <mxPoint x="1008" y="1551" />
             </Array>
             <mxPoint x="904" y="579" as="sourcePoint" />
@@ -109,7 +104,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="e10" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=13;labelBackgroundColor=#1E1E1E;endArrow=classic;labelPlacement=auto;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="np" value="SI">
-          <mxGeometry relative="1" x="0.28" y="20" as="geometry">
+          <mxGeometry relative="1" y="20" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
@@ -120,10 +115,9 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e13" edge="1" parent="1" source="r2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=13;labelBackgroundColor=#1E1E1E;endArrow=classic;exitX=0.5;exitY=0;entryX=0.5;entryY=0;rounded=0;orthogonalLoop=1;jettySize=auto;" target="d3">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.3511" as="geometry">
             <Array as="points">
-              <mxPoint x="820" y="833" />
-              <mxPoint x="820" y="790" />
+              <mxPoint x="750" y="790" />
               <mxPoint x="330" y="790" />
             </Array>
           </mxGeometry>
@@ -210,7 +204,7 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="47" y="1489" />
-              <mxPoint x="47" y="588" />
+              <mxPoint x="47" y="620" />
             </Array>
           </mxGeometry>
         </mxCell>
